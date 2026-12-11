@@ -1,0 +1,40 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": {{ product.metafields.custom.frage_1 | json }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ product.metafields.custom.antwort_frage_1 | metafield_text }}
+      }
+    },
+    {
+      "@type": "Question",
+      "name": {{ product.metafields.custom.frage_2 | json }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ product.metafields.custom.antwort_frage_2 | metafield_text }}
+      }
+    },
+    {
+      "@type": "Question",
+      "name": {{ product.metafields.custom.frage_3 | json }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ product.metafields.custom.antwort_frage_3 | metafield_text }}
+      }
+    },
+    {
+      "@type": "Question",
+      "name": {{ product.metafields.custom.frage_4| json }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ product.metafields.custom.antwort_frage_4 | metafield_text }}
+      }
+    }
+  ]
+}
+</script>

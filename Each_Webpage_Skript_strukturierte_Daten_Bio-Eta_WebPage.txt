@@ -1,0 +1,26 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Bio-Età Stressressitenz-Test",
+  "url": "https://bio-eta.de/product/bio-eta-stressresistenz-test/",
+  "description": "Hier per Placeholder den Metatag einfügen",
+  "inLanguage": de",
+  "datePublished": "2026-11-04",
+  "dateModified": "2026-11-05",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Bio-Età",
+    "url": "https://www.bio-eta.de",
+    "publisher": {
+      "@type": "Organization",
+      "name": "BioInvest GmbH",
+      "url": "https://www.bio-eta.de",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://bio-eta.de/wp-content/uploads/2026/05/bio-eta_logo_1000px.png"
+      }
+    }
+  }
+}
+</script>

@@ -1,0 +1,43 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Bio Età",
+  "url": "https://www.bio-eta.de",
+  "logo": "https://bio-eta.de/wp-content/uploads/2026/05/bio-eta_logo_1000px.png",
+  "sameAs": [
+    "https://www.instagram.com/bio-eta"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+49 (0) 9636 3679 960",
+    "contactType": "Customer Service",
+    "areaServed": ["DE", "AT", "CH", "EU"],
+    "availableLanguage": ["German", "English"],
+    "email": "info@bioinvest-gmbh.de"
+  },
+  "address": [
+    {
+      "@type": "PostalAddress",
+      "streetAddress": "Zur Betzenmühle 3",
+      "addressLocality": "Plößberg",
+      "postalCode": "95703",
+      "addressCountry": "DE"
+    }
+  ],
+  "founder": [
+    {
+      "@type": "Person",
+      "name": "Cornelia Gmeiner"
+    }
+  ],
+  "foundingDate": "2025-07-15",
+  "taxID": "DE1457634421",
+  "legalName": "BioInvest GmbH",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "Handelsregister Weiden",
+    "value": "HRB 6607"
+  }
+}
+</script>

@@ -1,0 +1,17 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DigitalDocument",
+  "name": "Anleitung_Wangenabstrich_TESTNAME",
+  "url": "https://www.bio-eta.de/media/wangenabstrich_TESTNAME.pdf",
+  "description": "Diese PDF erklärt Schritt für Schritt, wie der Wangenabstrich für die DNA-Entnahme beim Produkt TESTNAME funktioniert.",
+  "encodingFormat": "application/pdf",
+  "datePublished": "2026-11-30",
+  "inLanguage": "de",
+  "author": {
+    "@type": "Organization",
+    "name": "Bio-Eta",
+    "url": "https://www.bio-eta.de"
+  }
+}
+</script>
